@@ -10,6 +10,7 @@
     <!-- Abebe: Addition -->
     <button onclick="add()">Add (+)</button>
     <!-- TEAM BUTTONS PLACEHOLDER -->
+     <button onclick="sub()">Add (-)</button>
     <h3>Result: <span id="res">0</span></h3>
 
     <script>
@@ -19,6 +20,11 @@
         document.getElementById("res").innerText = a + b;
       }
       // nati FUNCTIONS PLACEHOLDER
+        function sub() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = a - b;
+      }
 
       // biruk
     </script>
