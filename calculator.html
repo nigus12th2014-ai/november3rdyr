@@ -11,6 +11,8 @@
     <button onclick="add()">Add (+)</button>
     <!-- TEAM BUTTONS PLACEHOLDER -->
      <button onclick="sub()">Add (-)</button>
+     <button onclick="multi()">multi (*)</button>
+
     <h3>Result: <span id="res">0</span></h3>
 
     <script>
@@ -25,6 +27,13 @@
         let b = Number(document.getElementById("num2").value);
         document.getElementById("res").innerText = a - b;
       }
+      //sintayehu
+        function multi() {
+        let a = Number(document.getElementById("num1").value);
+        let b = Number(document.getElementById("num2").value);
+        document.getElementById("res").innerText = a * b;
+      }
+
 
       // biruk
     </script>
