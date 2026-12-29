@@ -12,6 +12,7 @@
     <!-- TEAM BUTTONS PLACEHOLDER -->
      <button onclick="sub()">sub (-)</button>
      <button onclick="multi()">multi (*)</button>
+      <button onclick="divide()">divide (/)</button>
 
     <h3>Result: <span id="res">0</span></h3>
 
@@ -35,7 +36,14 @@
       }
     
 
+      
       // biruk
+      function divide() {
+let a = Number(document.getElementById("num1").value);
+let b = Number(document.getElementById("num2").value);
+document.getElementById("res").innerText = (b === 0) ? "Cannot divide by 0" : (a
+/ b);
+}
     </script>
   </body>
 </html>
